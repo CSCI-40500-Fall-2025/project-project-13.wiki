@@ -32,4 +32,4 @@ We use different granularity levels in our logging:
  In this example, we use a critical log. These are cases where a critical part of the program fails. For example, here, without loading RSA keys, none of our endpoints can be protected with authentication, which is a critical feature.
 
 Link to Dashboard with Log Charts:
-[Link](https://telemetry.betterstack.com/dashboards/LgDhty?rf=now-14d&rt=now)
+[Link](https://telemetry.betterstack.com/dashboards/LgDhty)
